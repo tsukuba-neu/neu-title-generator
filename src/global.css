@@ -1,0 +1,18 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  font-family: 'Gen Interface JP', system-ui, sans-serif;
+  font-size: 14px;
+  color: #1d1d1f;
+  background: #e9e9ec;
+  -webkit-font-smoothing: antialiased;
+}
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+}

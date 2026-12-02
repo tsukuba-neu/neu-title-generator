@@ -1,6 +1,10 @@
 import type { Settings } from './settings'
 
-export const FONT_FAMILY = '"Zen Kaku Gothic Antique", sans-serif'
+/**
+ * 欧文はInter、和文はZen Kaku Gothic Antiqueで組む（混植）。
+ * Interに含まれない文字は、ブラウザが次の書体にフォールバックして描画する。
+ */
+export const FONT_FAMILY = '"Inter", "Zen Kaku Gothic Antique", sans-serif'
 /** 書体のウェイトはタイトル・本文ともMedium */
 export const TITLE_WEIGHT = 500
 export const BODY_WEIGHT = 500

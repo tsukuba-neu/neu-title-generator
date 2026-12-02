@@ -107,6 +107,7 @@
 <script setup lang="ts">
 import { computed, nextTick, onMounted, onUnmounted, ref, watch } from 'vue'
 import {
+  FONT_FAMILY,
   computeLayout,
   normalizeParagraphs,
   splitByBlankLines,
@@ -180,6 +181,7 @@ const blockStyle = (b: TextBlock) => ({
   width: `${settings.width - layout.value.margin}px`,
   height: `${b.lines.length * b.lineHeight}px`,
   fontSize: `${b.size}px`,
+  fontFamily: FONT_FAMILY,
   fontWeight: b.weight,
   lineHeight: `${b.lineHeight}px`,
 })
@@ -355,7 +357,6 @@ function onLogoPointerDown(e: PointerEvent) {
   background: transparent;
   color: transparent;
   caret-color: var(--fg);
-  font-family: 'Zen Kaku Gothic Antique', sans-serif;
   white-space: pre;
   overflow: hidden;
   resize: none;

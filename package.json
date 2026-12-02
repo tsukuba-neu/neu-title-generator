@@ -30,7 +30,7 @@
     "@vitejs/plugin-vue": "6.0.9",
     "eslint": "9.39.4",
     "eslint-config-prettier": "10.1.8",
-    "eslint-plugin-vue": "10.11.1",
+    "eslint-plugin-vue": "10.12.1",
     "globals": "17.5.0",
     "lint-staged": "16.4.0",
     "prettier": "3.9.9",

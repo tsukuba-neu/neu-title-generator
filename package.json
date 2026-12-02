@@ -34,7 +34,7 @@
     "globals": "17.5.0",
     "lint-staged": "16.4.0",
     "prettier": "3.9.9",
-    "simple-git-hooks": "2.13.1",
+    "simple-git-hooks": "2.14.0",
     "typescript-eslint": "8.61.1",
     "vite": "7.3.5",
     "vue-tsc": "3.2.9"

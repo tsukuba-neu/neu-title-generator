@@ -29,7 +29,7 @@
     "@types/node": "24.13.6",
     "@vitejs/plugin-vue": "6.0.9",
     "eslint": "9.39.4",
-    "eslint-config-prettier": "10.1.8",
+    "eslint-config-prettier": "10.1.9",
     "eslint-plugin-vue": "10.11.1",
     "globals": "17.5.0",
     "lint-staged": "16.4.0",
